@@ -1,0 +1,13 @@
+{
+  "name": "rate-limiter",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "devDependencies": {
+    "eslint": "^8.57.1",
+    "prettier": "^3.10.1",
+    "prettier-eslint": "^16.4.2"
+  }
+}
