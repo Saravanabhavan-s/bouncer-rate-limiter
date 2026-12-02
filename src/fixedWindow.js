@@ -15,14 +15,14 @@ function fixedWindow({ max, windowMs, now = Date.now }) {
     entry.count++;
 
     if (entry.count > max) {
-      const retryAFter = Math.ceil(((window + 1) * windowMs - time) / 1000);
+      const retryAfter = Math.ceil(((window + 1) * windowMs - time) / 1000);
       res.set("Retry-After", String(retryAfter));
       return res.status(429).json({
         error: "Too many requests",
         retryAfterSeconds: retryAfter,
       });
-      next();
     }
+    next();
   };
 }
 
