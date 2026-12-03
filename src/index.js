@@ -1,3 +1,4 @@
 const { fixedWindow } = require("./fixedWindow");
+const { tokenBucket } = require("./tokenBucket");
 
-module.exports = { fixedWindow };
+module.exports = { fixedWindow, tokenBucket };
