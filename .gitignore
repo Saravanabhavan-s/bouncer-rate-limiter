@@ -3,3 +3,5 @@
 *-play.js
 *-test.js
 /scripts
+.eslintrc.json
+.prettierrc
